@@ -19,7 +19,7 @@ authors:
     given-names: "Xianwei"
 repository-code: "https://github.com/fangvv/LassoADMM"
 url: "https://fangvv.github.io/LassoADMM/"
-license: "GPL-3.0-only"
+license: "LicenseRef-MITNC-1.1"
 preferred-citation:
   type: "article"
   title: "A Distributed ADMM Approach for Collaborative Regression Learning in Edge Computing"
